@@ -14,14 +14,28 @@
 
     *{ box-sizing:border-box; }
     body{
+      position:relative;
+      isolation:isolate;
       margin:0;
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
       color:var(--ink);
-      background:
-        radial-gradient(1200px 600px at 10% 0%, rgba(255,255,255,.55), transparent 60%),
-        radial-gradient(900px 500px at 95% 10%, rgba(255,255,255,.35), transparent 55%),
-        linear-gradient(135deg, var(--egg) 0%, var(--egg2) 35%, var(--milk) 70%, var(--cream) 100%);
+      background:var(--cream);
       min-height:100vh;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:-12%;
+      z-index:-1;
+      pointer-events:none;
+      background:
+        radial-gradient(ellipse at 12% 18%, rgba(242,140,40,.78), transparent 42%),
+        radial-gradient(ellipse at 82% 25%, rgba(255,177,106,.78), transparent 38%),
+        radial-gradient(ellipse at 70% 85%, rgba(241,129,52,.65), transparent 42%),
+        radial-gradient(ellipse at 22% 78%, rgba(255,255,255,.9), transparent 38%),
+        radial-gradient(ellipse at 48% 46%, rgba(255,205,163,.62), transparent 45%);
+      filter:blur(34px);
+      opacity:.9;
     }
 
 
