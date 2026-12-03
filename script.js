@@ -9,7 +9,7 @@
     { category:"Tacos", name:"Tacos normal — AVEC FRITE", price:"2500 FCFA", image:"images/tacos 1 .jpg", icon:"🌮" },
     { category:"Tacos", name:"Tacos XL — AVEC FRITE", price:"3500 FCFA", image:"images/tacos 1 .jpg", icon:"🌮" },
     { category:"Bowl", name:"Bowl au tacos", price:"3500 / 4000 FCFA", image:"images/bowl-au-tacos.jpg", icon:"🥣" },
-    { category:"Accompagnement", name:"Bombe au fromage", price:"1500 / 2000 FCFA", image:"images/bombe-au-fromage.jpg", icon:"🧀", days:[6] },
+    { category:"Accompagnement", name:"Bombe au fromage", price:"1500 / 2000 FCFA", image:"images/bombe-au-fromage.jpg", icon:"🧀", days:[2] },
     { category:"Panini", name:"Panini", price:"2500 FCFA", image:"images/panini.jpg", icon:"🥪" },
     { category:"Poulet", name:"Poulet crispy", price:"4000 FCFA", image:"images/poulet crispy.jpg", icon:"🍗", days:[2,5] },
     { category:"Salade", name:"Salade poulet", price:"2000 / 2500 FCFA", image:"images/salade poulet.jpeg", icon:"🥗", days:[1] },
@@ -21,8 +21,6 @@
     { category:"Boissons", name:"Bissap", price:"1000 FCFA", image:"images/bissap.jpg", icon:"🥤" },
     { category:"Boissons", name:"Bubble tea", price:"2000 FCFA", image:"images/bubble-tea.jpg", icon:"🧋" },
     { category:"Plat", name:"Riz au gras", price:"2500 FCFA", image:"images/riz au gras.jpg", icon:"🍚", days:[2] },
-    { category:"Plat", name:"Escargot sauté avec banane", price:"3500 FCFA", image:"images/escargot-banane.jpg", icon:"🐌", days:[2] },
-    { category:"Plat", name:"Gésier avec banane", price:"3500 FCFA", image:"images/gesier-banane.jpeg", icon:"🍌", days:[2] },
     { category:"Mignardises", name:"Box de mignardises", price:"À partir de 5000 FCFA", image:"images/box-miniardises.png", icon:"🍱" },
     { category:"Dessert", name:"Tiramisu — Spéculoos, Kinder, Oreo ou Maltesers", price:"Petit pot : 2500 FCFA • Pot mixte : 4000 FCFA • Grand pot mixte : 4500 FCFA", image:"images/tiramisu-speculoos.jpg", icon:"🍰" }
   ];
