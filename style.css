@@ -37,6 +37,36 @@
         conic-gradient(from 225deg at 52% 50%, transparent 0deg, rgba(242,140,40,.16) 32deg, transparent 80deg, rgba(255,255,255,.55) 120deg, transparent 180deg, rgba(242,140,40,.14) 235deg, transparent 300deg, rgba(255,255,255,.4) 340deg, transparent 360deg);
       filter:blur(24px);
       opacity:.95;
+      animation:smoke-drift 34s ease-in-out infinite alternate;
+      transform-origin:center;
+    }
+    body::after{
+      content:"";
+      position:fixed;
+      inset:-16%;
+      z-index:-1;
+      pointer-events:none;
+      background:
+        radial-gradient(ellipse 42% 26% at 76% 18%, rgba(255,255,255,.72), transparent),
+        radial-gradient(ellipse 30% 44% at 17% 56%, rgba(222,103,34,.42), transparent),
+        radial-gradient(ellipse 36% 30% at 82% 76%, rgba(255,177,106,.62), transparent),
+        conic-gradient(from 40deg at 48% 52%, transparent 0deg, rgba(255,255,255,.38) 45deg, transparent 100deg, rgba(242,140,40,.18) 165deg, transparent 230deg, rgba(255,255,255,.32) 300deg, transparent 360deg);
+      filter:blur(32px);
+      opacity:.8;
+      animation:smoke-drift-reverse 46s ease-in-out infinite alternate;
+      transform-origin:center;
+    }
+    @keyframes smoke-drift{
+      from{ transform:translate3d(-2%, 1%, 0) scale(.98) rotate(-1deg); }
+      to{ transform:translate3d(2%, -1.5%, 0) scale(1.06) rotate(1deg); }
+    }
+    @keyframes smoke-drift-reverse{
+      from{ transform:translate3d(1.5%, -1%, 0) scale(1.04) rotate(1deg); }
+      to{ transform:translate3d(-1.5%, 1.5%, 0) scale(.98) rotate(-1deg); }
+    }
+    @media (prefers-reduced-motion: reduce){
+      body::before,
+      body::after{ animation:none; }
     }
 
 
