@@ -5,7 +5,6 @@
 
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  // Modifier ou ajouter les plats dans cette liste.
   const menuItems = [
     { category:"Tacos", name:"Tacos normal — AVEC FRITE", price:"2500 FCFA", image:"images/tacos 1 .jpg", icon:"🌮" },
     { category:"Tacos", name:"Tacos XL — AVEC FRITE", price:"3500 FCFA", image:"images/tacos 1 .jpg", icon:"🌮" },
@@ -20,20 +19,22 @@
     { category:"Boissons", name:"Cacao écrémé", price:"1000 FCFA", image:"images/cacao-ecreme.jpg", icon:"☕" },
     { category:"Boissons", name:"Jus de baobab", price:"1000 FCFA", image:"images/jus-baobab.jpg", icon:"🥤" },
     { category:"Boissons", name:"Bissap", price:"1000 FCFA", image:"images/bissap.jpg", icon:"🥤" },
+    { category:"Boissons", name:"Bubble tea", price:"2000 FCFA", image:"images/bubble-tea.jpg", icon:"🧋" },
     { category:"Plat", name:"Riz au gras", price:"2500 FCFA", image:"images/riz au gras.jpg", icon:"🍚", days:[2] },
     { category:"Plat", name:"Escargot sauté avec banane", price:"3500 FCFA", image:"images/escargot-banane.jpg", icon:"🐌", days:[2] },
     { category:"Plat", name:"Gésier avec banane", price:"3500 FCFA", image:"images/gesier-banane.jpeg", icon:"🍌", days:[2] },
-    { category:"Mignardises", name:"Box de mignardises", price:"À partir de 5000 FCFA", image:"images/box-miniardises.png", icon:"🍱" }
+    { category:"Mignardises", name:"Box de mignardises", price:"À partir de 5000 FCFA", image:"images/box-miniardises.png", icon:"🍱" },
+    { category:"Dessert", name:"Tiramisu — Spéculoos, Kinder, Oreo ou Maltesers", price:"Petit pot : 2500 FCFA • Pot mixte : 4000 FCFA • Grand pot mixte : 4500 FCFA", image:"images/tiramisu-speculoos.jpg", icon:"🍰" }
   ];
 
   const menuDays = ["Lundi", "Mardi", "Jeudi", "Vendredi", "Samedi", "Dimanche"];
-const menuDayNumbers = [1, 2, 4, 5, 6, 7];
+  const menuDayNumbers = [1, 2, 4, 5, 6, 7];
   const menuDaysElement = document.getElementById("menuDays");
   const menuGrid = document.getElementById("menuGrid");
   const menuDayTitle = document.getElementById("menuDayTitle");
   const todayDayNumber = new Date().getDay() || 7;
-const todayIndex = menuDayNumbers.findIndex(day => day >= todayDayNumber);
-let selectedDayIndex = todayIndex;
+  const todayIndex = menuDayNumbers.findIndex(day => day >= todayDayNumber);
+  let selectedDayIndex = todayIndex;
 
   function renderMenu(dayIndex){
     selectedDayIndex = dayIndex;
